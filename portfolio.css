@@ -1,23 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&display=swap');
 :root {
-  color-scheme: light;
-  --paper: #f7f5ee;
-  --card: #fffdf7;
-  --ink: #162923;
-  --muted: #43584d;
-  --green: #225b42;
-  --line: #c9d1c4;
-  --tint: #e5eddf;
+  color-scheme: dark;
+  --paper: #060606;
+  --card: #131313;
+  --ink: #F3F3EE;
+  --muted: #A6A6A0;
+  --green: #C6FF3D;
+  --line: #2B2B2B;
+  --tint: #131313;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 1.5rem; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 "Bricolage Grotesque", system-ui, sans-serif; }
 a { color: var(--green); text-underline-offset: .22em; }
 a:hover { text-decoration-thickness: .14em; }
 a:focus-visible { outline: .18rem solid var(--green); outline-offset: .25rem; border-radius: .15rem; }
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { line-height: 1.12; }
-h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+h1, h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 700; }
 h1 { font-size: clamp(3rem, 9vw, 7rem); letter-spacing: -.065em; }
 h1 span, .brand span { color: var(--green); }
 h2 { font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -.04em; }
@@ -32,7 +33,7 @@ main { min-height: 62vh; padding-bottom: clamp(3rem, 9vw, 6rem); }
 .top nav a, .brand { color: var(--ink); text-decoration: none; }
 .top nav a { padding-block: .35rem; }
 .top nav a:hover, .top nav a[aria-current] { text-decoration: underline; }
-.brand { font: bold 1.65rem/1 Georgia, serif; }
+.brand { font: 700 1.65rem/1 "Bricolage Grotesque", system-ui, sans-serif; }
 .skip { position: absolute; left: 1rem; top: 1rem; transform: translateY(-180%); background: var(--card); padding: .55rem .8rem; z-index: 1; }
 .skip:focus { transform: none; }
 
@@ -47,7 +48,7 @@ main { min-height: 62vh; padding-bottom: clamp(3rem, 9vw, 6rem); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
 .hero .actions, .intro .actions { margin-top: 1.5rem; }
 .button, .jump a { display: inline-block; border-radius: .45rem; padding: .55rem .9rem; font-weight: 650; }
-.button { background: var(--green); color: white; border: 1px solid var(--green); text-decoration: none; }
+.button { background: var(--green); color: #0A0A0A; border: 1px solid var(--green); text-decoration: none; }
 .button:hover { text-decoration: underline; }
 .button.secondary, .jump a { color: var(--green); background: var(--card); border: 1px solid var(--line); }
 
@@ -57,7 +58,7 @@ main { min-height: 62vh; padding-bottom: clamp(3rem, 9vw, 6rem); }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
 .block > .grid { margin-top: 1.2rem; }
 .card { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--card); padding: clamp(1rem, 3vw, 1.5rem); }
-.card h2 { font: 650 1.25rem/1.12 system-ui, sans-serif; letter-spacing: normal; }
+.card h2 { font: 650 1.25rem/1.12 "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: normal; }
 .card .actions { margin-top: auto; font-weight: 600; }
 .status { border-radius: .35rem; padding: .12rem .48rem; background: var(--tint); }
 .details { max-width: 54rem; }
