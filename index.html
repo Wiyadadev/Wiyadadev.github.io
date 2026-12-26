@@ -103,6 +103,7 @@ ol.steps p{margin:0;color:var(--muted);font-size:16.5px}
 .contact h2{font-size:clamp(34px,5vw,56px)}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 18px}
 
 @media (max-width:860px){
   .hero .wrap,.proj,.contact .wrap{grid-template-columns:1fr}
@@ -134,7 +135,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <a href="#services">Services</a>
       <a href="#work">Work</a>
       <a href="#process">Process</a>
-      <a class="btn" href="#contact" data-contact>Start a project</a>
+      <a href="portfolio.html">Projects</a>
+      <a href="about.html">About</a>
+      <a class="btn" href="mailto:Devwiyada1@gmail.com?subject=Project%20enquiry" data-contact>Start a project</a>
     </nav>
   </div>
 </header>
@@ -146,7 +149,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <h1>AI agents that do the boring work for you.</h1>
       <p class="lead">I build lead research tools, Thai-language web apps and security log analysis in Python and JavaScript. You get working software, the source code and a clear handover.</p>
       <div class="actions">
-        <a class="btn" href="#contact" data-contact>Book a free 20-minute call</a>
+        <a class="btn" href="mailto:Devwiyada1@gmail.com?subject=Project%20enquiry" data-contact>Email me about your project</a>
         <a class="btn ghost" href="#work">See my work</a>
       </div>
       <p class="avail">Open for freelance projects</p>
@@ -265,7 +268,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div>
       <p>I'm Wiyada, a developer in Thailand working as Vyada.System. I focus on backend work: APIs, bots and automated workflows. Send two or three sentences about your task and I'll reply with whether I can help and a rough estimate.</p>
       <div class="actions" id="contact-links">
-        <a class="btn" href="https://github.com/Wiyadadev" rel="noopener">Message me on GitHub</a>
+        <a class="btn" href="mailto:Devwiyada1@gmail.com?subject=Project%20enquiry">Email me</a>
       </div>
     </div>
   </div>
@@ -275,14 +278,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <footer>
   <div class="wrap">
     <span>Wiyada · Vyada.System</span>
-    <a href="https://github.com/Wiyadadev" rel="noopener">GitHub</a>
+    <span class="foot-links">
+      <a href="portfolio.html">Projects</a>
+      <a href="demo.html">Demos</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/Wiyadadev" rel="noopener">GitHub</a>
+    </span>
   </div>
 </footer>
 
 <script>
 // Fill these in, then the buttons update by themselves. Leave blank to hide.
 const CONTACT = {
-  email: "",     // e.g. "hello@example.com"
+  email: "Devwiyada1@gmail.com",
   line: "",      // LINE ID or full line.me link
   booking: ""    // e.g. a Cal.com or Calendly link
 };
